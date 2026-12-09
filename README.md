@@ -18,6 +18,18 @@ A ferramenta principal é **JuicyPotato**. Os executáveis com nomes x64 e x86 s
 
 Os nomes dos arquivos indicam as variantes pretendidas. A arquitetura efetiva, a versão e a correspondência dos executáveis com o código-fonte não estão comprovadas apenas por esses nomes.
 
+## Modo de uso
+
+O uso descrito nesta seção é a **consulta e análise estática do repositório**. O objetivo é localizar os componentes, entender as configurações declaradas e registrar o que pode ser confirmado a partir dos arquivos.
+
+1. **Localize a implementação.** Abra [JuicyPotato.cpp](JuicyPotato/JuicyPotato.cpp) para identificar a fonte principal e consulte [JuicyPotato/](JuicyPotato/) para relacionar os módulos auxiliares ao projeto.
+2. **Leia a configuração como texto.** Em [JuicyPotato.vcxproj](JuicyPotato/JuicyPotato.vcxproj), confira os grupos de configuração, as plataformas, o SDK e os toolsets declarados. Compare essas informações com a seção de dependências deste README.
+3. **Identifique os artefatos.** Consulte [Release/x64/](Release/x64/) e [JuicyPotato/x64/Release/](JuicyPotato/x64/Release/) para distinguir executáveis, objetos, símbolos e logs. Registre o caminho completo de cada item; os dois executáveis estão na mesma pasta, apesar dos nomes diferentes.
+4. **Interprete as versões separadamente.** A constante `VERSION` descreve a fonte. Os nomes dos executáveis e a pasta em que estão não confirmam sua versão, arquitetura efetiva ou equivalência ao código.
+5. **Mantenha a análise rastreável.** Associe cada observação ao arquivo e ao commit consultados. Ao registrar o inventário, diferencie informações declaradas no projeto, arquivos presentes e propriedades ainda não verificadas.
+
+O resultado dessa consulta é um mapa dos componentes e de suas dependências declaradas. A seção **Versão e estado desta cópia** reúne os pontos que permanecem sem comprovação ou precisam de documentação adicional.
+
 ## Tecnologias e dependências declaradas
 
 As informações abaixo refletem os arquivos de projeto e os cabeçalhos da fonte.
